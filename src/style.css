@@ -1,0 +1,71 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #18181c;
+}
+
+#app {
+  position: fixed;
+  inset: 0;
+}
+
+#app canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  display: block;
+  /* agar seret di layar sentuh tidak diambil alih browser */
+  touch-action: none;
+}
+
+#hud {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font: 12px/1.4 "Segoe UI", system-ui, sans-serif;
+  color: #dcc591;
+  background: rgba(24, 24, 28, 0.82);
+  border: 1px solid #3a3a44;
+  border-radius: 6px;
+  padding: 6px 10px;
+  user-select: none;
+}
+
+#hud .hint {
+  color: #8a8694;
+}
+
+#hud button {
+  font: inherit;
+  width: 22px;
+  height: 22px;
+  line-height: 1;
+  color: #18181c;
+  background: #dcc591;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#hud button:hover {
+  background: #f0dcae;
+}
+
+#hud button:active {
+  background: #b89f6c;
+}
+
+@media (max-width: 600px) {
+  #hud .hint {
+    display: none;
+  }
+
+  #hud button {
+    width: 36px;
+    height: 36px;
+  }
+}
